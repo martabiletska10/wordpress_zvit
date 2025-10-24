@@ -1,0 +1,1288 @@
+/* CSS Variables */
+:root {
+    --primary-color: #224f6c;
+    --text-color: #000000;
+    --white: #ffffff;
+    --accent-color: #618dd0;
+    --border-color: #000000;
+    --feature-bg: #faf8f9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--primary-color);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Container */
+.container {
+    max-width: 1299px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    justify-content: space-between;
+}
+
+#contact {
+    color: #fff;
+}
+
+/* Header */
+.header {
+    background: var(--primary-color);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}   
+
+.header.sticky {
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+.logo {
+    position: fixed;
+    left: 0px;
+    top: 0px;
+    padding-left: 20px;
+    padding-top: 20px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    z-index: 102;
+    text-decoration: none;
+}
+
+.logo-img {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.speed-core {
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+/* Burger Menu */
+.burger-toggle {
+    display: none;
+}
+
+.burger-menu {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 30px;
+    height: 20px;
+    cursor: pointer;
+    position: absolute;
+    right: 20px;
+    top: 35px;
+    z-index: 101;
+}
+
+.burger-menu span {
+    width: 100%;
+    height: 3px;
+    background-color: var(--text-color);
+    transition: all 0.3s ease;
+    color: #fff;
+}
+
+.nav {
+    position: fixed;
+    right: 50px;
+    top: 0px;
+    align-items: center;
+    animation: menu-out 500ms normal ease;
+}
+
+.nav-home,
+.nav-program,
+.nav-about,
+.nav-contact {
+    color: var(--white);
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 90px;
+    text-decoration: none;
+    transition: color 0.3s;
+    margin: 15px;
+}
+
+.nav-home:hover,
+.nav-program:hover,
+.nav-about:hover,
+.nav-contact:hover {
+    color: var(#fff);
+}
+
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 862px;
+    margin-bottom: 50px;
+}
+
+.header-img {
+    width: 100%;
+    height: 900px;
+    object-fit: cover;
+    border-radius: 20px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0px;
+}
+
+.hero-content {
+    top: 40%;
+    line-height: 100px;
+    transform: translateY(-50%);
+    width: 100%;
+    text-align: right;
+    right: 20px;
+    left: 600px;
+    display: flex;
+    flex-direction: column;
+    position: relative;  
+}
+
+.hero-text {
+    width: 800px;
+    line-height: 120px;
+    color: var(--white);
+    font-size: 120px;
+    font-weight: 900;
+}
+
+.signup-button {
+    width: 240px;
+    height: 60px;
+    background: var(--primary-color);
+    border-radius: 10px;
+    color: var(--white);
+    font-size: 24px;
+    font-weight: 600;
+    text-align: center;
+    line-height: 60px;
+    position: relative;
+    margin: 20px 0 0 auto;
+    top: 50%;
+    left: -490px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.signup-button:hover {
+    background-color: var(--accent-color);
+}
+
+/* About Section */
+.about {
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    padding: 50px 0;
+    margin-bottom: 50px;
+    min-height: 400px;
+}
+
+.section-title {
+    color: var(--text-color);
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-between;
+    gap: 87px;
+    padding: 0 50px;
+}
+
+.feature {
+    background: var(--feature-bg);
+    border-radius: 20px;
+    width: 355px;
+    height: 289px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.feature-img {
+    width: 139px;
+    height: 100px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.feature-text {
+    color: var(--text-color);
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 35px;
+}
+
+/* Training Section */
+.training {
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    padding: 100px;
+    margin-bottom: 50px;
+    min-height: 800px;
+}
+
+.training-modules {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 133px;
+    padding: 0;
+}
+
+.section-tit {
+    color: var(--text-color);
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 200px;
+}
+
+.module {
+    margin-top: 40px;
+    background: var(--primary-color);
+    border: 5px solid var(--border-color);
+    border-radius: 20px;
+    width: 500px;
+    height: 447px;
+    position: relative;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.step-number {
+    background: #d9d9d9;
+    border: 3px solid var(--border-color);
+    border-radius: 50%;
+    width: 91px;
+    height: 91px;
+    color: var(--accent-color);
+    font-size: 64px;
+    font-weight: 900;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    left: -5px;
+    top: -140px;
+}
+
+.module-title {
+    color: var(--text-color);
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 40px;
+    position: absolute;
+    top: -135px;
+    left: 100px;
+}
+
+
+.module ul {
+    list-style: none;
+    color: var(--white);
+    font-size: 30px;
+    line-height: 50px;
+    margin-top: 0px;
+}
+
+/* Team Section */
+.team {
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    padding: 50px 0;
+    margin-bottom: 50px;
+    min-height: 1200px;
+}
+
+.team .section-title {
+    text-align: left;
+    padding-left: 50px;
+    margin-bottom: 50px;
+}
+
+.team-description {
+    color: var(--text-color);
+    font-size: 38px;
+    line-height: 50px;
+    max-width: 1110px;
+    margin: 0 50px 50px;
+}
+
+.coaches {
+    display: flex;
+    gap: 72px;
+    margin: 0 50px 50px;
+}
+
+.coach {
+    text-align: center;
+}
+
+.coach-img {
+    width: 507.93px;
+    height: 491px;
+    border: 10px solid var(--primary-color);
+    object-fit: cover;
+}
+
+.coach-name {
+    color: var(--text-color);
+    font-size: 50px;
+    font-weight: 700;
+    margin: 20px 0;
+}
+
+.coach-bio {
+    color: var(--text-color);
+    font-size: 32px;
+    line-height: 50px;
+}
+
+.reviews-title {
+    color: var(--text-color);
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+    margin: 50px 0;
+}
+
+.reviews {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 148px;
+    padding: 0 50px;
+}
+
+.review {
+    text-align: center;
+}
+
+.review-img {
+    width: 204px;
+    height: 213px;
+    border-radius: 50%;
+    border: 5px solid var(--primary-color);
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.review-text {
+    color: var(--text-color);
+    font-size: 36px;
+    line-height: 50px;
+}
+
+/* CTA Section */
+.cta {
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    padding: 50px 0;
+    margin-bottom: 50px;
+    min-height: 1200px;
+}
+
+.cta .section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.signup-form {
+    max-width: 1193px;
+    margin: 0 auto;
+    background: var(--primary-color);
+    border: 6px solid var(--border-color);
+    padding: 40px;
+}
+
+.form-group {
+    margin-bottom: 40px;
+}
+
+.form-group label {
+    color: var(--white);
+    font-size: 40px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    height: 96px;
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    border-radius: 50px;
+    padding: 15px;
+    font-size: 20px;
+    opacity: 0.8;
+}
+
+.form-group textarea {
+    height: 164px;
+    border-radius: 20px;
+}
+
+.required {
+    color: var(--white);
+    font-size: 40px;
+    display: inline-block;
+    margin-left: 10px;
+}
+
+.submit-button {
+    width: 784px;
+    height: 95px;
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    border-radius: 50px;
+    color: var(--text-color);
+    font-size: 48px;
+    font-weight: 700;
+    text-align: center;
+    margin: 20px auto;
+    display: block;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-button:hover {
+    background-color: #e0e0e0;
+}
+
+/* Footer */
+.footer {
+    background: var(--white);
+    border: 5px solid var(--border-color);
+    padding: 60px 20px;
+    text-align: center;
+    min-height: 400px;
+    margin-top: 50px;
+}
+
+.newsletter-title {
+    color: var(--text-color);
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 30px;
+}
+
+.newsletter-form {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.newsletter-form input {
+    width: 967px;
+    height: 88px;
+    background: var(--primary-color);
+    border: 6px solid var(--border-color);
+    border-radius: 70px;
+    padding: 15px;
+    font-size: 35px;
+    color: var(--white);
+}
+
+.newsletter-form input::placeholder {
+    color: var(--white);
+}
+
+.subscribe-button {
+    width: 308px;
+    height: 88px;
+    background: var(--primary-color);
+    border: 6px solid var(--border-color);
+    border-radius: 70px;
+    color: var(--white);
+    font-size: 35px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.subscribe-button:hover {
+    background-color: #1a3f58;
+}
+
+.newsletter-consent {
+    color: var(--text-color);
+    font-size: 38px;
+    line-height: 45px;
+    max-width: 1225px;
+    margin: 0 auto 30px;
+}
+
+.year {
+    color: var(--text-color);
+    font-size: 64px;
+}
+
+.cookie-bar {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--primary-color);
+    color: var(--white);
+    padding: 15px;
+    text-align: center;
+    z-index: 1000;
+    display: none;
+}
+.cookie-bar p {
+    margin: 0;
+    font-size: 16px;
+    display: inline;
+}
+.cookie-accept {
+    background: var(--white);
+    color: var(--text-color);
+    border: none;
+    padding: 5px 15px;
+    margin-left: 10px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+
+.go-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary-color);
+    color: var(--white);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: none;
+    font-size: 24px;
+    cursor: pointer;
+    display: none;
+    z-index: 1000;
+}
+.go-top:hover {
+    background: var(--accent-color);
+}
+
+.modal { /* приховати за замовчуванням */
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0, 0, 0, 0.5); /* напівпрозорий фон */
+}
+
+.modal-content {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 2rem;
+    border-radius: 12px;
+    width: 90%;
+    max-width: 500px;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.modal-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.modal-form input,
+.modal-form textarea {
+    width: 100%;
+    padding: 0.5rem;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.submit-button {
+    background-color: aliceblue;
+    color: #000000;
+    padding: 0.7rem 1.5rem;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    font-size: 1rem;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    flex-direction: column;
+}
+
+.modal-content {
+    background: white;
+    padding: 2rem;
+    border-radius: 10px;
+    width: 90%;
+    max-width: 500px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
+    text-align: left;
+    position: relative;
+}
+
+.modal-close {
+    position: absolute;
+    top: 10px;
+    right: 15px;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #333;
+}
+
+.modal-form h2,
+.modal-form p,
+.modal-form label {
+    color: #000;
+}
+
+.modal-form .form-group {
+    margin-bottom: 1rem;
+}
+
+.modal-form input,
+.modal-form textarea {
+    width: 100%;
+    padding: 0.6rem;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    box-sizing: border-box;
+}
+
+
+.submit-button {
+    background: #000;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 400px;
+}
+
+.submit-button:hover {
+    background: #333;
+}
+
+
+
+
+/* Responsive Design */
+/* @media (max-width: 1200px) {
+   
+.container {
+    max-width: 1299px;
+    margin: 0 auto;
+    padding: 20px;
+    position: relative;
+    justify-content: space-between;
+}
+
+
+.header {
+    background: var(--primary-color);
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    justify-content: space-between;
+    align-items: center;
+}  
+
+    .hero {
+        height: 600px;
+    }
+
+    .header-img {
+        width: 100%;
+        height: 600px;
+    }
+
+    .hero-content {
+        left: 50%;
+        transform: translateX(-50%);
+        text-align: center;
+        right: auto;
+    }
+
+    .hero-text {
+        font-size: 60px;
+        line-height: 70px;
+    }
+
+    .signup-button {
+        margin: 20px auto;
+        position: relative;
+        left: 0;
+        top: 0;
+    }
+
+    .features {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .feature {
+        width: 100%;
+        max-width: 355px;
+    }
+
+    .training-modules {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        padding: 0 20px;
+    }
+
+    .module {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .coaches {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .reviews {
+        grid-template-columns: 1fr;
+        gap: 50px;
+        padding: 0 20px;
+    }
+} */
+
+@media (max-width: 768px) {
+    .nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: var(--primary-color);
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        z-index: 100;
+        transform: translateX(100%);
+        transition: transform 0.3s ease;
+    }
+
+    .training-modules {
+       display: grid;
+       grid-template-columns: 1fr;
+
+    }
+
+    .burger-toggle:checked ~ .nav {
+        display: flex;
+        transform: translateX(0);
+    }
+
+    .burger-menu span{
+        background-color: #fff;
+    }
+
+    .burger-toggle:checked + .burger-menu span:nth-child(1) {
+        transform: rotate(45deg) translate(5px, 5px);
+    }
+
+    .burger-toggle:checked + .burger-menu span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .burger-toggle:checked + .burger-menu span:nth-child(3) {
+        transform: rotate(-45deg) translate(7px, -7px);
+    }
+
+    .burger-menu {
+        display: flex;
+        right: 20px;
+        top: 30px;
+        position: fixed;
+    }
+
+
+    .nav a {
+        margin: 20px 0;
+        font-size: 24px;
+        line-height: normal;
+    }
+
+    .logo {
+        position: fixed;
+        padding-left: 10px;
+    }
+
+    .speed-core {
+        line-height: normal;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .header-img {
+        width: 100%;
+        height: 400px;
+    }
+
+    .hero-content {
+        top: 40%;
+        transform: translateY(-50%);
+        width: 90%;
+        text-align: right;
+        right: 20px;
+        left: 300px;
+        display: flex;
+        flex-direction: column;
+        position: relative;  
+    }
+
+    .hero-text {
+        left: 600px;
+        width: 250px;
+        font-size: 40px;
+        line-height: 40px;
+    }
+
+    .signup-button {
+        width: 100px;
+        height: 30px;
+        font-size: 14px;
+        line-height: 30px;
+        position: relative;
+        top: -15px;
+        left: -300px;
+    }
+
+    .section-title, .section-tit {
+        font-size: 32px;
+        margin-bottom: 30px;
+    }
+
+    .section-tit {
+        margin-bottom: 150px;
+    }
+
+    .team .section-title {
+        text-align: center;
+        padding-left: 0;
+    }
+
+    .features {
+        padding: 0 20px;
+    }
+
+    .feature {
+        width: 100%;
+        height: 200px;
+    }
+
+    .feature-img {
+        width: 80px;
+        height: 60px;
+    }
+
+    .feature-text {
+        font-size: 16px;
+        line-height: 24px;
+        padding: 0 10px;
+    }
+
+    .training {
+        padding: 30px 20px;
+    }
+
+    .training-modules {
+        gap: 60px;
+    }
+
+    .module {
+        padding: 20px;
+        margin-top: 60px;
+    }
+
+    .step-number {
+        width: 60px;
+        height: 60px;
+        font-size: 32px;
+        top: -100px;
+        left: 35px;
+        transform: translateX(-50%);
+    }
+
+    .module-title {
+        top: -100px;
+        font-size: 30px;
+        line-height: 30px;
+        text-align: justify;
+    }
+
+    .module ul {
+        font-size: 25px;
+        line-height: 40px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .team-description {
+        font-size: 28px;
+        line-height: 36px;
+        margin: 30 20px 30px;
+    }
+
+    .coaches {
+        gap: 30px;
+        margin: 0 20px 30px;
+    }
+
+    .coach-img {
+        width: 250px;
+        height: 250px;
+    }
+
+    .coach-name {
+        font-size: 32px;
+        line-height: 40px;
+        margin: 15px 0;
+    }
+
+    .coach-bio {
+        font-size: 27px;
+        line-height: 38px;
+    }
+
+    .reviews-title {
+        font-size: 40px;
+        margin: 30px 0;
+    }
+
+    .review-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .review-text {
+        font-size: 24px;
+        line-height: 32px;
+    }
+
+    .cta {
+        padding: 30px 0;
+        min-height: auto;
+    }
+
+    .signup-form {
+        padding: 20px;
+    }
+
+    .form-group label {
+        font-size: 28px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        height: 60px;
+        font-size: 16px;
+        border-radius: 30px;
+    }
+
+    .form-group textarea {
+        height: 120px;
+        border-radius: 15px;
+    }
+
+    .required {
+        font-size: 28px;
+    }
+
+    .submit-button {
+        width: 100%;
+        height: 60px;
+        font-size: 28px;
+        border-radius: 30px;
+        background-color: #000000;
+    }
+
+    .footer {
+        padding: 40px 15px;
+    }
+
+    .newsletter-title {
+        font-size: 32px;
+        margin-bottom: 20px;
+    }
+
+    .newsletter-form {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .newsletter-form input {
+        width: 100%;
+        height: 50px;
+        font-size: 20px;
+        border-radius: 30px;
+    }
+
+    .subscribe-button {
+        width: 50%;
+        height: 50px;
+        font-size: 20px;
+        border-radius: 30px;
+        margin: 0 auto;
+    }
+
+    .newsletter-consent {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .year {
+        font-size: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero {
+        height: 350px;
+    }
+
+    .header-img {
+        height: 350px;
+    }
+
+    .hero-content {
+        right: 15px;
+        
+    }
+
+    .hero-text {
+        width: 100px;
+        font-size: 94px;
+        line-height: 28px;
+    }
+
+    .signup-button {
+        width: 110px;
+        height: 25px;
+        font-size: 14px;
+        line-height: 25px;
+        margin: 15px 0 0 auto;
+    }
+
+    .section-title, .section-tit {
+        font-size: 28px;
+        margin-bottom: 20px;
+    }
+
+    .burger-menu span{
+        background-color: #fff;
+    }
+
+    .feature {
+        height: 180px;
+    }
+
+    .feature-img {
+        width: 70px;
+        height: 50px;
+    }
+
+    .feature-text {
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .container {
+       display: flex;
+       grid-template-columns: 1fr;
+
+    }
+
+    .module {
+        margin-top: 50px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .module-title {
+        font-size: 20px;
+        line-height: 26px;
+        margin-left: 30px;
+        text-align: right;
+        font-size: 18px;   
+    }
+
+    .module .description {
+        text-align: justify;
+        margin-left: 80px;
+        margin-top: -10px; 
+        font-size: 15px;
+    }
+
+    .module ul {
+        font-size: 16px;
+        line-height: 24px;
+    }
+
+    .step-number {
+        width: 40px;
+        height: 40px;
+        font-size: 24px;
+        top: 15px;
+        left: 30px;
+    }
+
+    .team-description {
+        font-size: 24px;
+        line-height: 30px;
+    }
+
+    .coach-img {
+        width: 50px;
+        height: 50px;
+    }
+
+    .coach-name {
+        font-size: 28px;
+    }
+
+    .coach-bio {
+        font-size: 30px;
+        line-height: 28px;
+    }
+
+    .reviews-title {
+        font-size: 32px;
+    }
+
+    .review-img {
+        width: 100px;
+        height: 100px;
+    }
+
+    .review-text {
+        font-size: 20px;
+        line-height: 28px;
+    }
+
+    .form-group label {
+        font-size: 24px;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        height: 50px;
+        font-size: 14px;
+        border-radius: 25px;
+    }
+
+    .form-group textarea {
+        height: 100px;
+        border-radius: 10px;
+    }
+
+    .required {
+        font-size: 24px;
+    }
+
+    .submit-button {
+        height: 50px;
+        font-size: 24px;
+        border-radius: 25px;
+    }
+
+    .newsletter-title {
+        font-size: 28px;
+    }
+
+    .newsletter-form input {
+        height: 45px;
+        font-size: 18px;
+        border-radius: 25px;
+    }
+
+    .subscribe-button {
+        width: 60%;
+        height: 45px;
+        font-size: 18px;
+        border-radius: 25px;
+    }
+
+    .newsletter-consent {
+        font-size: 20px;
+        line-height: 26px;
+    }
+
+    .year {
+        font-size: 32px;
+    }
+
+    .menuicon{
+        color: #fff;
+    }
+}
